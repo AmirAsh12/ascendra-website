@@ -47,4 +47,27 @@ module.exports = [
     },
     igCaption: "Missed a lesson? Ollie 🦉 has your weekly catch-up\n\n✅ Your complete LinkedIn checklist\n📄 Summarise a long report with Claude, safely\n👀 Recruiters judge you before they click\n✉️ Hard email? Get the tone right\n\n📌 Save this to catch up later\n➡️ Follow Ascendra for new LinkedIn and AI lessons every week\n\n#LinkedInTips #AI #Claude #CareerGrowth #Ascendra",
   },
+  {
+    week: 3,
+    publishDate: '2026-11-08',
+    title: ['Busy week?', 'Your 4 lessons'],
+    about: 'Ascendra teaches LinkedIn and AI skills, one simple step at a time.',
+    recap: [
+      ['briefcase', 'Easy Apply is not your friend', 'When to apply directly'],
+      ['list-todo', 'A to-do list is not a plan', 'Turn it into priorities'],
+      ['pen-line', 'Stop saying passionate', 'Write a better About'],
+      ['search-check', 'Ask for a critique', 'Check your work first'],
+    ],
+    script: {
+      hook: "Hello again! Ollie here.",
+      recap: [
+        'Skip Easy Apply.',
+        'Plan your week.',
+        'Drop "passionate".',
+        'Get a critique first.',
+      ],
+      cta: 'Follow for more!',
+    },
+    igCaption: "Busy week? Ollie 🦉 has the 4 lessons you might have missed\n\n💼 Easy Apply is not your friend\n📝 A long to-do list is not a plan\n✍️ Stop saying \"passionate\" in your About section\n🔎 Ask Claude to critique your draft before you send it\n\n📌 Save this to catch up later\n➡️ Follow Ascendra for new LinkedIn and AI lessons every week\n\n#LinkedInTips #AI #Claude #CareerGrowth #Ascendra",
+  },
 ];
