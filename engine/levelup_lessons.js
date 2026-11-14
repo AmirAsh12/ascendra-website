@@ -117,4 +117,41 @@ Everyone says it, so it blends in. Swap adjectives for proof and show what you a
   youtube: { title: 'Stop Saying Passionate on LinkedIn (LinkedIn Level Up 3) #shorts', description: 'Lesson 3 of LinkedIn Level Up by Ascendra: why buzzwords make your About section blend in, and five things to write instead.\n#LinkedInTips #PersonalBranding #Ascendra' },
   tags: TAGS,
 },
+{
+  day: 4, offer: 0, titleA: 'Looks Complete?', titleB: 'LinkedIn May Disagree', subtitle: 'Lesson 4: the sections people skip',
+  why: [['search', 'Get found', 'Skipped sections hide you from search'], ['badge-check', 'Build trust', 'Detail makes a profile believable'], ['filter', 'Pass the filters', 'Recruiters filter by what you fill in']],
+  steps: [['list-checks', 'Skills', ['Words from adverts you want', 'Pin your top ones']], ['briefcase', 'Experience', ['Two or three lines per role', 'What you did, not just the title']], ['target', 'Job goals', ['Set location and roles', 'Recruiters filter by these']], ['link', 'Custom URL', ['Swap numbers for your name', 'Put it on your CV']], ['message-square-quote', 'Recommendations', ['Ask one manager or colleague', 'Say what to mention']]],
+  do: ['Fill in every role', 'Use skills from real adverts', 'Ask for one recommendation'], avoid: ['Job titles with no detail', 'A random number URL', 'Leaving job goals blank'],
+  tip: 'Pro tip: view your profile as a stranger would',
+  script: { hook: ['Your LinkedIn profile can look finished and still be hiding you.', 'These are the sections most people skip.'], stepsIntro: 'Five to fill in.', steps: ['Skills. Use the words from adverts you want.', 'Experience. Two or three lines under every role.', 'Job goals. Set your location and the roles you want.', 'Custom URL. Swap the numbers for your name.', 'Recommendations. Ask one person, and say what to mention.'], doAvoid: 'Fill in the detail. Do not stop at job titles.', cta: 'Follow Ascendra for the next LinkedIn lesson.' },
+  linkedin: `Your profile looks complete. LinkedIn may disagree
+
+LinkedIn Level Up, lesson 4.
+
+A photo, a headline and a list of job titles can feel finished. But the sections most people skip are the ones that help recruiters find you and trust what they see.
+
+Complete is not the same as filled in.
+
+1️⃣ Skills: add the skills from the adverts you want, and pin your top ones
+2️⃣ Experience: two or three lines under every role, what you did, not just the title
+3️⃣ Job goals: set your location and the roles you want, recruiters filter by these
+4️⃣ Custom URL: swap the random numbers for your name, then put it on your CV
+5️⃣ Recommendations: ask one manager or colleague, and say what you'd like them to mention
+
+Quick test: open your profile as a stranger. What would they still not know about you?
+
+Which of these five have you skipped? 👇
+
+#LinkedInTips #LinkedInProfile #JobSearch #CareerGrowth #Ascendra`,
+  instagram: `LinkedIn Level Up, lesson 4: your profile looks complete, but is it? 🧐
+
+Skills, experience detail, job goals, a custom URL and one recommendation. The sections most people skip are the ones recruiters use.
+
+📌 Save this for your next profile check
+➡️ Follow Ascendra for the next LinkedIn lesson
+
+#LinkedInTips #LinkedInProfile #JobSearch #CareerGrowth #Ascendra`,
+  youtube: { title: 'Your LinkedIn Profile Is Not as Complete as You Think (LinkedIn Level Up 4) #shorts', description: 'Lesson 4 of LinkedIn Level Up by Ascendra: the five profile sections most people skip, and how to fill them in so recruiters can find and trust you.\n#LinkedInTips #LinkedInProfile #Ascendra' },
+  tags: TAGS,
+},
 ];

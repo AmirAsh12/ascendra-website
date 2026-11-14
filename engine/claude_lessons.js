@@ -251,4 +251,74 @@ Paste your draft, name the reader, ask for the 3 biggest problems. Then fix it i
   youtube: { title: 'Use AI to Critique Your Work Before You Send It (Claude for Work 7) #shorts', description: 'Lesson 7 of Claude for Work by Ascendra: five steps to get honest feedback on a draft from Claude while keeping your own voice.\n#AI #Claude #Productivity #Ascendra' },
   tags: TAGS,
 },
+{
+  day: 8, offer: 0, titleA: 'Interview Soon?', titleB: 'Rehearse It With Claude', subtitle: 'Lesson 8: practise before the real one',
+  why: [['mic', 'Practise out loud', 'Answers improve with rehearsal'], ['circle-help', 'No surprise questions', 'Hear the hard ones first'], ['message-square', 'Instant feedback', 'Know what to fix before the day']],
+  steps: [['file-text', 'Paste the advert', ['Plus a short summary of you', 'No private details']], ['settings', 'Set it up', ['"Interview me for this role"', '"One question at a time"']], ['message-circle', 'Answer for real', ['Type or speak', 'Use real examples']], ['clipboard-check', 'Ask for feedback', ['"What was weak or missing?"', '"How could it be clearer?"']], ['repeat', 'Go again', ['Redo your weakest answer', 'Ask for a tougher follow-up']]],
+  do: ['Use real examples', 'Answer one question at a time', 'Redo your weakest answer'], avoid: ['Memorising AI answers', 'Sharing private details', 'Practising only once'],
+  tip: 'Pro tip: ask "What would make you hesitate to hire me?"',
+  script: { hook: ['Reading the job advert is not interview practice.', 'Let Claude play the interviewer instead.'], stepsIntro: 'Five steps.', steps: ['Paste the advert and a short summary of you.', 'Ask it to interview you, one question at a time.', 'Answer for real, with your own examples.', 'Ask what was weak, and how to make it clearer.', 'Redo your weakest answer, then ask for a tougher one.'], doAvoid: 'Use your own examples. Do not memorise AI answers.', cta: 'Follow Ascendra for the next Claude lesson.' },
+  linkedin: `Don't walk into an interview without rehearsing it
+
+Claude for Work, lesson 8.
+
+Most people prepare by reading the job advert and thinking about what they might say. Then a question comes they didn't expect, and the answer comes out messy. Practising out loud is what makes the difference, and Claude can play the interviewer.
+
+1️⃣ Paste the job advert: plus a short summary of your experience (no private details)
+2️⃣ Set it up: "Interview me for this role. Ask one question at a time and wait for my answer"
+3️⃣ Answer for real: type or speak, and use real examples from your own work
+4️⃣ Ask for feedback: "What was weak or missing? How could I make it clearer?"
+5️⃣ Go again: redo your weakest answer, then ask for a tougher follow-up
+
+Bonus: ask "What would make you hesitate to hire me?"
+
+Which interview question do you dread most? 👇
+
+#AI #Claude #JobSearch #InterviewTips #Ascendra`,
+  instagram: `Claude for Work, lesson 8: rehearse your interview with Claude 🎤
+
+Paste the advert, ask it to interview you one question at a time, answer with real examples, then ask for honest feedback.
+
+📌 Save this for your next interview
+➡️ Follow for the next Claude lesson
+
+#AI #Claude #InterviewTips #JobSearch #Ascendra`,
+  youtube: { title: 'Practise a Job Interview With AI Before the Real One (Claude for Work 8) #shorts', description: 'Lesson 8 of Claude for Work by Ascendra: five steps to rehearse a job interview with Claude, get honest feedback and improve your weakest answers.\n#AI #Claude #InterviewTips #Ascendra' },
+  tags: TAGS,
+},
+{
+  day: 9, offer: 0, titleA: 'New Topic at Work?', titleB: 'Learn It Faster', subtitle: 'Lesson 9: explain, check, then quiz',
+  why: [['graduation-cap', 'At your level', 'No jargon you have not met yet'], ['circle-help', 'Ask anything', 'No question is too basic'], ['brain', 'Make it stick', 'Testing beats rereading']],
+  steps: [['user', 'Say where you are', ['"I am new to this"', 'And why you need it']], ['book-open', 'Ask for the basics', ['"Explain it simply"', '"Use an everyday example"']], ['list-checks', 'Find the key ideas', ['"What are the 5 things to know?"', '"What do beginners get wrong?"']], ['shield-check', 'Check it', ['Compare with a trusted source', 'Ask a colleague']], ['circle-check-big', 'Get quizzed', ['"Ask me 5 questions"', '"Tell me what I missed"']]],
+  do: ['Say your level up front', 'Ask the basic questions', 'Check facts that matter'], avoid: ['Treating it as the final word', 'Skipping the quiz', 'Pasting confidential material'],
+  tip: 'Pro tip: ask it to explain it back three ways',
+  script: { hook: ['Reading more about a topic is not the fastest way to learn it.', 'Getting tested on it is.'], stepsIntro: 'Five steps with Claude.', steps: ['Say you are new to it, and why you need it.', 'Ask for a simple explanation, with an everyday example.', 'Ask for the five key ideas, and common mistakes.', 'Check anything important against a trusted source.', 'Then ask it to quiz you, and tell you what you missed.'], doAvoid: 'Get quizzed, and check the facts that matter.', cta: 'Follow Ascendra for the next Claude lesson.' },
+  linkedin: `Reading more is not the fastest way to learn something new
+
+Claude for Work, lesson 9.
+
+When you need to get up to speed on a new tool, process or topic at work, the usual move is to read article after article. It feels productive, but very little sticks. Claude can explain it at your level and then test you, which is where the learning happens.
+
+1️⃣ Say where you are: "I'm new to this, and I need it for a project at work"
+2️⃣ Ask for the basics: "Explain it simply, with an everyday example"
+3️⃣ Find the key ideas: "What are the 5 things to know? What do beginners get wrong?"
+4️⃣ Check it: compare anything important with a trusted source or a colleague
+5️⃣ Get quizzed: "Ask me 5 questions, one at a time, and tell me what I missed"
+
+Bonus: ask it to explain the same idea three different ways until one clicks.
+
+What's one thing you'd like to learn faster at work? 👇
+
+#AI #Claude #Learning #Productivity #Ascendra`,
+  instagram: `Claude for Work, lesson 9: learn a new topic faster 🧠
+
+Say your level, ask for a simple explanation, check what matters, then let Claude quiz you.
+
+📌 Save this for the next thing you need to learn
+➡️ Follow for the next Claude lesson
+
+#AI #Claude #Learning #AITips #Ascendra`,
+  youtube: { title: 'Learn Anything New at Work Faster With AI (Claude for Work 9) #shorts', description: 'Lesson 9 of Claude for Work by Ascendra: five steps to learn a new topic with Claude, from a simple explanation to a quick quiz, and how to check the facts.\n#AI #Claude #Learning #Ascendra' },
+  tags: TAGS,
+},
 ];
