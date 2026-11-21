@@ -321,4 +321,74 @@ Say your level, ask for a simple explanation, check what matters, then let Claud
   youtube: { title: 'Learn Anything New at Work Faster With AI (Claude for Work 9) #shorts', description: 'Lesson 9 of Claude for Work by Ascendra: five steps to learn a new topic with Claude, from a simple explanation to a quick quiz, and how to check the facts.\n#AI #Claude #Learning #Ascendra' },
   tags: TAGS,
 },
+{
+  day: 10, offer: 0, titleA: 'Status Update?', titleB: 'Make It Worth Reading', subtitle: 'Lesson 10: a weekly update in five minutes',
+  why: [['clock', 'Save time', 'From rough notes to update fast'], ['eye', 'Easy to scan', 'Your manager sees what matters'], ['flag', 'Flag issues early', 'Blockers stand out, not buried']],
+  steps: [['notebook-pen', 'Dump your notes', ['What you did this week', 'Rough is fine']], ['users', 'Name the reader', ['"This is for my manager"', '"Keep it short"']], ['layout-list', 'Ask for a structure', ['Done, next, blockers', 'One line each']], ['triangle-alert', 'Lead with what matters', ['Decisions and risks first', 'Small tasks last']], ['shield-check', 'Check before sending', ['Every fact is correct', 'Nothing confidential added']]],
+  do: ['Start from your own notes', 'Put blockers near the top', 'Check every fact'], avoid: ['Listing every small task', 'Letting it invent progress', 'Pasting confidential data'],
+  tip: 'Pro tip: ask "What would my manager want to know first?"',
+  script: { hook: ['A longer status update does not look more productive.', 'It just gets skimmed.'], stepsIntro: 'Five steps with Claude.', steps: ['Paste your rough notes from the week.', 'Say who it is for, and keep it short.', 'Ask for three parts: done, next, and blockers.', 'Put decisions and risks first.', 'Check every fact before you send it.'], doAvoid: 'Start from your notes. Never let it invent progress.', cta: 'Follow Ascendra for the next Claude lesson.' },
+  linkedin: `Your status update is too long to be read
+
+Claude for Work, lesson 10.
+
+Most weekly updates list everything that happened, in the order it happened. The one thing your manager needed to know, a blocker or a decision, ends up in the middle where nobody sees it. A shorter update with the right order does more work, and Claude can turn your rough notes into one in a few minutes.
+
+1️⃣ Dump your notes: what you did this week, rough is fine
+2️⃣ Name the reader: "This is a weekly update for my manager. Keep it short"
+3️⃣ Ask for a structure: done, next, blockers, one line each
+4️⃣ Lead with what matters: decisions and risks first, small tasks last
+5️⃣ Check before sending: every fact is yours and correct, nothing confidential added
+
+Bonus: ask "What would my manager want to know first?"
+
+How do you share updates at work today: email, chat or a meeting? 👇
+
+#AI #Claude #Productivity #Communication #Ascendra`,
+  instagram: `Claude for Work, lesson 10: write a status update people actually read 📋
+
+Paste your rough notes, say who it's for, ask for done, next and blockers, then check every fact before you send.
+
+📌 Save this for Friday afternoon
+➡️ Follow for the next Claude lesson
+
+#AI #Claude #Productivity #AITips #Ascendra`,
+  youtube: { title: 'Write a Weekly Status Update With AI in 5 Minutes (Claude for Work 10) #shorts', description: 'Lesson 10 of Claude for Work by Ascendra: five steps to turn rough notes into a short, clear weekly update with Claude, with blockers up front and every fact checked.\n#AI #Claude #Productivity #Ascendra' },
+  tags: TAGS,
+},
+{
+  day: 11, offer: 0, titleA: 'Only You Know How?', titleB: 'Write the Guide', subtitle: 'Lesson 11: turn a task into step-by-step instructions',
+  why: [['users', 'Help others', 'Colleagues can cover for you'], ['clock', 'Fewer repeat questions', 'Point people to the guide'], ['list-checks', 'Fewer mistakes', 'Same steps every time']],
+  steps: [['mic', 'Explain it roughly', ['Type it like you would say it', 'Order does not matter yet']], ['list-ordered', 'Ask for numbered steps', ['"Turn this into a how-to"', '"One action per step"']], ['circle-help', 'Ask what is missing', ['"What would a beginner ask?"', 'Fill the gaps yourself']], ['triangle-alert', 'Add the warnings', ['Common mistakes', 'Who to ask if stuck']], ['user-check', 'Test it on someone', ['Let a colleague follow it', 'Fix where they get stuck']]],
+  do: ['Explain it in your own words', 'Let it ask you questions', 'Test it on a real person'], avoid: ['Letting it guess the steps', 'Adding passwords or private data', 'Skipping the test'],
+  tip: 'Pro tip: ask "Which step is most likely to go wrong?"',
+  script: { hook: ['If only you know how to do a task, that is not job security.', 'It is a problem waiting for your next day off.'], stepsIntro: 'Five steps with Claude.', steps: ['Explain the task roughly, the way you would say it.', 'Ask for numbered steps, one action each.', 'Ask what a beginner would still need to know.', 'Add common mistakes, and who to ask if stuck.', 'Let a colleague try it, then fix the gaps.'], doAvoid: 'Use your own words. Never add passwords.', cta: 'Follow Ascendra for the next Claude lesson.' },
+  linkedin: `If only you know how to do it, that's a risk, not job security
+
+Claude for Work, lesson 11.
+
+Every team has tasks that live in one person's head. It works until that person is off sick, on holiday or busy, and then everything waits. Writing a guide feels like a big job, so it never happens. Claude makes it a ten minute job, as long as the knowledge comes from you.
+
+1️⃣ Explain it roughly: type it the way you'd say it to a new colleague, order doesn't matter yet
+2️⃣ Ask for numbered steps: "Turn this into a step-by-step guide, one action per step"
+3️⃣ Ask what's missing: "What would a beginner still need to ask?" Then fill the gaps yourself
+4️⃣ Add the warnings: common mistakes, and who to ask if they get stuck
+5️⃣ Test it on someone: let a colleague follow it, and fix where they get stuck
+
+Bonus: ask "Which step is most likely to go wrong?"
+
+Which task at your work lives in just one person's head? 👇
+
+#AI #Claude #Productivity #Teamwork #Ascendra`,
+  instagram: `Claude for Work, lesson 11: turn a task only you know into a guide anyone can follow 📘
+
+Explain it roughly, ask for numbered steps, let Claude point out the gaps, then test it on a colleague.
+
+📌 Save this before your next holiday
+➡️ Follow for the next Claude lesson
+
+#AI #Claude #Productivity #AITips #Ascendra`,
+  youtube: { title: 'Turn Any Work Task Into a Step-by-Step Guide With AI (Claude for Work 11) #shorts', description: 'Lesson 11 of Claude for Work by Ascendra: five steps to turn a task you know into a clear how-to guide with Claude, then test it on a colleague.\n#AI #Claude #Productivity #Ascendra' },
+  tags: TAGS,
+},
 ];

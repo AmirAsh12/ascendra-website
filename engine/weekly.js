@@ -70,4 +70,25 @@ module.exports = [
     },
     igCaption: "Busy week? Ollie 🦉 has the 4 lessons you might have missed\n\n💼 Easy Apply is not your friend\n📝 A long to-do list is not a plan\n✍️ Stop saying \"passionate\" in your About section\n🔎 Ask Claude to critique your draft before you send it\n\n📌 Save this to catch up later\n➡️ Follow Ascendra for new LinkedIn and AI lessons every week\n\n#LinkedInTips #AI #Claude #CareerGrowth #Ascendra",
   },
+  {
+    week: 4,
+    publishDate: '2026-11-22',
+    title: ['Short on time?', 'Here is your week'],
+    about: 'Ascendra teaches LinkedIn and AI skills, one simple step at a time.',
+    recap: [
+      ['list-checks', 'Looks complete?', 'Fill the sections people skip'],
+      ['mic', 'Rehearse your interview', 'Let Claude ask the questions'],
+      ['brain', 'Learn something new faster', 'Explain, check, then quiz'],
+    ],
+    script: {
+      hook: "Hey there! Ollie's weekly catch-up.",
+      recap: [
+        'Finish your profile.',
+        'Rehearse your interview.',
+        'Learn faster with quizzes.',
+      ],
+      cta: 'Follow for more!',
+    },
+    igCaption: "Short on time? Ollie 🦉 has this week's lessons in one quick catch-up\n\n✅ Your LinkedIn profile is not as complete as you think\n🎤 Rehearse your interview with Claude\n🧠 Learn a new topic faster: explain, check, then quiz\n\n📌 Save this to catch up later\n➡️ Follow Ascendra for new LinkedIn and AI lessons every week\n\n#LinkedInTips #AI #Claude #CareerGrowth #Ascendra",
+  },
 ];
