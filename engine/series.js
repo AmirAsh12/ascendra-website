@@ -20,7 +20,7 @@ module.exports = process.env.SERIES === 'levelup' ? {
   label: d => `LinkedIn Level Up · Lesson ${d}`, next: d => 'Next: another LinkedIn lesson',
   recolor: html => html, vals: ['VISIBLE', 'CREDIBLE', 'FOUND'], mark: 'mountain',
 } : claude ? {
-  key: 'claude', name: 'Claude for Work', total: 11, lessons: require('./claude_lessons.js'),
+  key: 'claude', name: 'Claude for Work', total: 13, lessons: require('./claude_lessons.js'),
   label: d => `Claude for Work · Lesson ${d}`, next: d => 'Next: another Claude lesson',
   recolor: html => SWAP.reduce((h, [a, b]) => h.split(a).join(b), html),
   vals: ['FASTER', 'SMARTER', 'SAFER'], mark: 'sparkles',

@@ -91,4 +91,23 @@ module.exports = [
     },
     igCaption: "Short on time? Ollie 🦉 has this week's lessons in one quick catch-up\n\n✅ Your LinkedIn profile is not as complete as you think\n🎤 Rehearse your interview with Claude\n🧠 Learn a new topic faster: explain, check, then quiz\n\n📌 Save this to catch up later\n➡️ Follow Ascendra for new LinkedIn and AI lessons every week\n\n#LinkedInTips #AI #Claude #CareerGrowth #Ascendra",
   },
+  {
+    week: 5,
+    publishDate: '2026-11-29',
+    title: ['Two quick wins', 'for your week'],
+    about: 'Ascendra teaches LinkedIn and AI skills, one simple step at a time.',
+    recap: [
+      ['layout-list', 'Status updates people read', 'Done, next, blockers'],
+      ['list-ordered', 'Write the guide', 'Turn a task into clear steps'],
+    ],
+    script: {
+      hook: "Hello again! Ollie here with your recap.",
+      recap: [
+        'Shorter status updates.',
+        'Write the how-to guide.',
+      ],
+      cta: 'Follow for more!',
+    },
+    igCaption: "Two quick wins from Ollie 🦉 for your work week\n\n📋 Write a status update people actually read: done, next, blockers\n📘 Turn a task only you know into a guide anyone can follow\n\n📌 Save this to catch up later\n➡️ Follow Ascendra for new LinkedIn and AI lessons every week\n\n#AI #Claude #Productivity #CareerGrowth #Ascendra",
+  },
 ];

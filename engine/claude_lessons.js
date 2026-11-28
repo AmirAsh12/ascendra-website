@@ -391,4 +391,74 @@ Explain it roughly, ask for numbered steps, let Claude point out the gaps, then 
   youtube: { title: 'Turn Any Work Task Into a Step-by-Step Guide With AI (Claude for Work 11) #shorts', description: 'Lesson 11 of Claude for Work by Ascendra: five steps to turn a task you know into a clear how-to guide with Claude, then test it on a colleague.\n#AI #Claude #Productivity #Ascendra' },
   tags: TAGS,
 },
+{
+  day: 12, offer: 0, titleA: 'Meeting Tomorrow?', titleB: 'Prepare in Minutes', subtitle: 'Lesson 12: walk in with a goal and your answers ready',
+  why: [['clock', 'Shorter meetings', 'Everyone knows the plan'], ['target', 'A clear outcome', 'Leave with a decision'], ['shield-check', 'Fewer surprises', 'Hard questions answered early']],
+  steps: [['target', 'Say what you want', ['One outcome for the meeting', '"I need a decision on X"']], ['file-text', 'Share the context', ['Paste the invite and notes', 'Remove anything confidential']], ['list-ordered', 'Ask for an agenda', ['Three points, in order', 'A time for each']], ['circle-help', 'Get the hard questions', ['"What will they ask me?"', 'Prepare short answers']], ['send', 'Send it ahead', ['Agenda to everyone invited', 'The day before']]],
+  do: ['Decide your goal first', 'Send the agenda early', 'Practise the hard answers'], avoid: ['Pasting confidential details', 'Ten-point agendas', 'Walking in unprepared'],
+  tip: 'Pro tip: ask "What could stop us agreeing?"',
+  script: { hook: ['Most meetings are not wasted in the room.', 'They are wasted the day before, when nobody prepared.'], stepsIntro: 'Five steps with Claude.', steps: ['Say the one outcome you want from the meeting.', 'Paste the invite and notes, nothing confidential.', 'Ask for a short agenda with three points.', 'Ask what questions they will put to you.', 'Send the agenda the day before.'], doAvoid: 'Decide your goal first. Never walk in unprepared.', cta: 'Follow Ascendra for the next Claude lesson.' },
+  linkedin: `Most meetings are wasted the day before they happen
+
+Claude for Work, lesson 12.
+
+A meeting with no clear goal drifts. People talk, nothing gets decided, and another meeting gets booked. The fix is not a better meeting, it's ten minutes of preparation the day before. Claude can do most of that preparation with you, as long as you decide what you actually want.
+
+1️⃣ Say what you want: one outcome, for example "I need a decision on the new rota"
+2️⃣ Share the context: paste the invite and your notes, and take out anything confidential
+3️⃣ Ask for an agenda: "Give me a three point agenda with a time for each"
+4️⃣ Get the hard questions: "What are they likely to ask me?" Then prepare short answers
+5️⃣ Send it ahead: share the agenda with everyone invited the day before
+
+Bonus: ask "What could stop us agreeing?"
+
+Do you usually get an agenda before a meeting, yes or no? 👇
+
+#AI #Claude #Productivity #Meetings #Ascendra`,
+  instagram: `Claude for Work, lesson 12: prepare for tomorrow's meeting in ten minutes 🗓️
+
+Decide the one outcome you want, ask Claude for a short agenda and the hard questions you'll face, then send the agenda the day before.
+
+📌 Save this for your next big meeting
+➡️ Follow for the next Claude lesson
+
+#AI #Claude #Productivity #AITips #Ascendra`,
+  youtube: { title: 'Prepare for Any Meeting With AI in 10 Minutes (Claude for Work 12) #shorts', description: 'Lesson 12 of Claude for Work by Ascendra: five steps to prepare for a meeting with Claude, from one clear goal to a short agenda and answers to the hard questions.\n#AI #Claude #Productivity #Ascendra' },
+  tags: TAGS,
+},
+{
+  day: 13, offer: 0, titleA: 'Too Much Jargon?', titleB: 'Say It Simply', subtitle: 'Lesson 13: rewrite for people outside your team',
+  why: [['eye', 'Easier to read', 'People finish your message'], ['message-circle', 'Fewer questions', 'Clear the first time'], ['users', 'Reach more people', 'Non-experts follow you']],
+  steps: [['clipboard-paste', 'Paste your draft', ['An email, report or slide', 'Your words first']], ['users', 'Describe the reader', ['"A customer, not an expert"', 'What they already know']], ['message-square-text', 'Ask for plain English', ['"Swap jargon for everyday words"', 'Short sentences']], ['search-check', 'Check the meaning', ['Nothing important lost', 'Facts still correct']], ['mic', 'Read it aloud', ['If you stumble, simplify', 'Make the final edit yours']]],
+  do: ['Name your reader', 'Explain the terms you keep', 'Read it aloud'], avoid: ['Losing key facts', 'Talking down to people', 'Pasting confidential text'],
+  tip: 'Pro tip: ask "Which sentence would a newcomer misread?"',
+  script: { hook: ['Jargon does not make you sound clever.', 'It makes people stop reading.'], stepsIntro: 'Five steps with Claude.', steps: ['Paste your draft, in your own words first.', 'Describe the reader and what they already know.', 'Ask for plain English and short sentences.', 'Check nothing important was lost.', 'Read it aloud, and simplify where you stumble.'], doAvoid: 'Name your reader. Never lose the key facts.', cta: 'Follow Ascendra for the next Claude lesson.' },
+  linkedin: `Jargon doesn't make you sound clever. It makes people stop reading
+
+Claude for Work, lesson 13.
+
+Every team has its own words. Inside the team they save time. Outside it, in an email to a customer or a report for another department, they make people guess, skim or give up. Plain English is not dumbing down, it's making sure your point lands. Claude is good at this rewrite, as long as you check the meaning afterwards.
+
+1️⃣ Paste your draft: an email, report or slide, written in your own words first
+2️⃣ Describe the reader: "This is for a customer, not an expert. They know X but not Y"
+3️⃣ Ask for plain English: "Swap the jargon for everyday words and keep sentences short"
+4️⃣ Check the meaning: make sure nothing important was lost and every fact is still right
+5️⃣ Read it aloud: wherever you stumble, simplify, and make the final edit yourself
+
+Bonus: ask "Which sentence would a newcomer misread?"
+
+What's one piece of work jargon you wish people would stop using? 👇
+
+#AI #Claude #Writing #Communication #Ascendra`,
+  instagram: `Claude for Work, lesson 13: turn jargon into plain English people actually read ✍️
+
+Paste your draft, tell Claude who the reader is, ask for everyday words and short sentences, then check the meaning and read it aloud.
+
+📌 Save this for your next report
+➡️ Follow for the next Claude lesson
+
+#AI #Claude #Writing #AITips #Ascendra`,
+  youtube: { title: 'Rewrite Work Jargon in Plain English With AI (Claude for Work 13) #shorts', description: 'Lesson 13 of Claude for Work by Ascendra: five steps to turn a jargon-heavy draft into plain English with Claude, without losing the meaning.\n#AI #Claude #Writing #Ascendra' },
+  tags: TAGS,
+},
 ];
